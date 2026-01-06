@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title data-i18n="head.title"></title>
+        <meta name="description" content="Asociación de vecinos constituida en 1996, cuya actividad consiste en procurar la contínua mejora del bienestar de Amara Berri. 1996 urtean legalki eratu zen Elkartea. Bere jarduera nagusiena Amara gure auzoko ongizatea atengabe hobetzea da.">
+        <meta name="keywords" content="asociación, vecinos, amara, berri, auzo, elkartea, abae">
+
+        <meta name="author" content="ABAE">
+        <meta name="copyright" content="© 2025 ABAE. Todos los derechos reservados.">
+
+        <!-- Open Graph -->
+        <meta property="og:title" content="ABAE">
+        <meta property="og:description" content="Amara Berriko Auzo Elkartea">
+        <meta property="og:image" content="resources/img/main-logo.png">
+        <meta property="og:url" content="https://www.amaravecinos.es">
+        <meta property="og:type" content="website">
+
+        <!-- Twitter Cards -->
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:title" content="ABAE">
+        <meta name="twitter:description" content="Amara Berriko Auzo Elkartea">
+        <meta name="twitter:image" content="https://tusitio.com/imagen-twitter.jpg">
+
+        <!-- Favicon -->
+        <link rel="icon" href="resources/img/favicon.ico" type="image/x-icon">
+
+        <!-- FontFamily -->
+        <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab&display=swap" rel="stylesheet">
+
+        <!-- Tailwind CDN -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="resources/css/corporate.css">
+        
+        <!-- Multidioma -->
+        <script src="resources/js/lang/es.js"></script>
+        <script src="resources/js/lang/eu.js"></script>
+        <script src="resources/js/lang/multilanguage.js"></script>
+        
+        <!-- Otros -->
+        <script src="resources/js/toggle-menu-nav.js"></script>
+        <script src="resources/js/buscador.js"></script>
+    </head>
+    <body>
+        <nav class="bg-white sticky top-0 z-50 shadow border-b border-[var(--primary-color)]">
+            <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16 uppercase">
+                    <!-- Logo -->
+                    <div class="flex items-center">
+                        <img src="resources/img/favicon.ico" alt="Logo" class="h-10 w-10" />
+                    </div>
+
+                    <!-- Menú escritorio -->
+                    <ul class="hidden md:flex space-x-6 items-center uppercase">
+                        <li><a href="#" class="hover:text-[var(--primary-color)] transition duration-300" data-i18n="nav.home"></a></li>
+                        <li><a href="quienes.html" class="hover:text-[var(--primary-color)] transition duration-300" data-i18n="nav.quienes"></a></li>
+                        <li><a href="novedades.html" class="hover:text-[var(--primary-color)] transition duration-300" data-i18n="nav.novedades"></a></li>
+                        <li><a href="vida-en-el-barrio.html" class="hover:text-[var(--primary-color)] transition duration-300" data-i18n="nav.barrio"></a></li>
+                    </ul>
+
+                    <!-- Idioma + Asociate escritorio -->
+                    <div class="hidden md:flex items-center space-x-4">
+                        <div class="uppercase">
+                            <a onclick="setLang('es')" class="cursor-pointer hover:text-[var(--primary-color)] transition duration-300">es</a> / <a onclick="setLang('eu')" class="cursor-pointer hover:text-[var(--primary-color)] transition duration-300">eu</a>
+                        </div>
+                        <a href="asociate.html" class="uppercase ml-2 px-3 py-1 border border-[var(--primary-color)] text-white bg-[var(--primary-color)] hover:bg-transparent hover:text-[var(--primary-color)] transition duration-300 text-sm font-medium" data-i18n="nav.asociate"></a>
+                    </div>
+
+                    <!-- Botón menú móvil -->
+                    <div class="md:hidden flex items-center space-x-4">
+                        <!-- Botón "Asociate" móvil -->
+                        <a href="asociate.html" class="uppercase ml-2 px-3 py-1 border border-[var(--primary-color)] text-white bg-[var(--primary-color)] hover:bg-white hover:text-[var(--primary-color)] transition duration-300 text-sm font-medium" data-i18n="nav.asociate"></a>
+
+                        <button id="menu-btn" type="button" class="focus:outline-none" aria-label="Toggle menu">
+                            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menú móvil -->
+            <div id="menu-movil" class="md:hidden hidden px-4 pt-4 pb-6 border-t border-[var(--primary-color)] bg-white">
+                <ul class="space-y-4 text-center uppercase">
+                    <li><a href="#" class="block hover:text-[var(--primary-color)] transition duration-300" data-i18n="nav.home"></a></li>
+                    <li><a href="quienes.html" class="block hover:text-[var(--primary-color)] transition duration-300" data-i18n="nav.quienes"></a></li>
+                    <li><a href="novedades.html" class="block hover:text-[var(--primary-color)] transition duration-300" data-i18n="nav.novedades"></a></li>
+                    <li><a href="vida-en-el-barrio.html" class="block hover:text-[var(--primary-color)] transition duration-300" data-i18n="nav.barrio"></a></li>
+                    <li>
+                        <div>
+                            <a onclick="setLang('es')" class="cursor-pointer hover:text-[var(--primary-color)] transition duration-300">es</a> / <a onclick="setLang('eu')" class="cursor-pointer hover:text-[var(--primary-color)] transition duration-300">eu</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <header class="relative h-[500px] bg-cover bg-center" style="background-image: url('resources/img/fondo-header.jpg');">
+          <div class="absolute inset-0 bg-black/40"></div>
+          <div class="relative z-10 flex flex-col justify-center items-center text-center h-full px-4">
+            <h1 class="text-white text-6xl md:text-8xl font-bold">ABAE</h1>
+            <p class="mt-4 text-white text-md md:text-lg leading-relaxed uppercase">
+              <strong class="font-bold" data-i18n="index.header.lema"></strong>. <span data-i18n="index.header.descripcion.eu"></span>.<br>
+              <strong class="font-bold" data-i18n="index.header.lema"></strong>. <span data-i18n="index.header.descripcion.es"></span>.
+            </p>
+          </div>
+        </header>
+        
+        <main class="mx-auto max-w-screen-xl border-y border-gray-300 py-5 my-5">
+          <div class="mb-6">
+            <input id="buscadorNoticias" type="text" placeholder="Buscar noticias..." class="w-full px-4 py-2 border border-gray-300 shadow-sm focus:outline-none focus:ring-1 focus:ring-[var(--primary-color)]"/>
+          </div>
+            <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              
+              <!-- Noticia 1 -->
+              <article class="border border-gray-200 overflow-hidden shadow-sm bg-white">
+                <img src="resources/img/fondo-header.jpg" alt="Imagen de la noticia" class="w-full h-64 object-cover">
+                <div class="p-6">
+                  <h2 class="text-2xl font-bold text-gray-800 mb-2">Título de la noticia</h2>
+                  <p class="text-sm text-gray-500 mb-4">Publicado el 1 de agosto de 2025</p>
+                  <p class="text-gray-700 mb-6">
+                    Breve descripción de la noticia. Aquí se resumen los puntos principales de manera atractiva para invitar a seguir leyendo o consultar el documento relacionado.
+                  </p>
+                  <div class="flex gap-4">
+                    <a href="ruta/del/archivo.pdf" target="_blank" class="inline-block px-4 py-2 text-sm font-medium text-white bg-[var(--primary-color)] border border-[var(--primary-color)] hover:bg-transparent hover:text-[var(--primary-color)] transition duration-300">
+                      Ver recurso
+                    </a>
+                    <a href="ruta/del/archivo.pdf" download class="inline-block px-4 py-2 text-sm font-medium text-[var(--primary-color)] border border-[var(--primary-color)] hover:bg-[var(--primary-color)] hover:text-white transition duration-300">
+                      Descargar recurso
+                    </a>
+                  </div>
+                </div>
+              </article>
+              
+              <!-- Noticia 2 -->
+              <article class="border border-gray-200 overflow-hidden shadow-sm bg-white">
+                <img src="resources/img/fondo-header.jpg" alt="Imagen de la noticia" class="w-full h-64 object-cover">
+                <div class="p-6">
+                  <h2 class="text-2xl font-bold text-gray-800 mb-2">Título de otra noticia</h2>
+                  <p class="text-sm text-gray-500 mb-4">Publicado el 30 de julio de 2025</p>
+                  <p class="text-gray-700 mb-6">
+                    Otra descripción breve. Puedes clonar este artículo y cambiar los datos para nuevas noticias.
+                  </p>
+                  <div class="flex gap-4">
+                    <a href="ruta/del/archivo2.pdf" target="_blank" class="inline-block px-4 py-2 text-sm font-medium text-white bg-[var(--primary-color)] border border-[var(--primary-color)] hover:bg-transparent hover:text-[var(--primary-color)] transition duration-300">
+                      Ver recurso
+                    </a>
+                    <a href="ruta/del/archivo2.pdf" download class="inline-block px-4 py-2 text-sm font-medium text-[var(--primary-color)] border border-[var(--primary-color)] hover:bg-[var(--primary-color)] hover:text-white transition duration-300">
+                      Descargar recurso
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </section>
+        </main>
+
+        <footer class="space-y-5 bg-gray-800 text-white text-center py-4 border-t-4 border-[var(--primary-color)]">
+            <div class="flex justify-center space-x-6">
+                <a href="https://x.com/aavvamaraberri" target="_blank" class="text-gray-300 hover:text-[var(--primary-color)] transition duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
+                </a>
+                <a href="https://facebook.com/AmaraBerriAuzoElkartea" target="_blank" class="text-gray-300 hover:text-[var(--primary-color)] transition duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/>
+                    </svg>
+                </a>
+                <a href="www.youtube.com/@amaraberriauzoelkarteaabae223" target="_blank" class="text-gray-300 hover:text-[var(--primary-color)] transition duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/>
+                    </svg>
+                </a>
+            </div>
+            <a href="mailto:amaravecinos@gmail.com" data-i18n="footer.contactar" class="inline-block uppercase px-4 py-2 border border-[var(--primary-color)] bg-[var(--primary-color)] text-white hover:bg-transparent hover:text-[var(--primary-color)] transition duration-300 text-sm font-medium"></a>
+            <p class="text-sm">Marcelino Soroa Plaza, 4 bajo 20011 DONOSTIA-SAN SEBASTIÁN</p>
+            <p class="text-sm"><a href="tel:+34943475100">943 47 51 00</a></p>
+            <p class="text-sm" data-i18n="footer.derechos"></p>
+        </footer>
+    </body>
+</html>

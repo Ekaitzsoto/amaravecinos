@@ -1,0 +1,4 @@
+/* Desde aquí se puede cambiar el color corporativo de la página*/
+:root {
+    --primary-color: #84cc16; /* lime-500 de TailwindCSS */
+}
